@@ -48,5 +48,5 @@ Parameters:
 In my laptop, I run:
 
 cd ~/code/gmailmbox
-uv run gmailmbox.py --mbox ~/Anand/Mail/straive.mbox --update
+uv run gmailmbox.py --mbox ~/Documents/Mail/straive.mbox --update
 -->
